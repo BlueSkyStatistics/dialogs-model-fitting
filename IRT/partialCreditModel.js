@@ -76,7 +76,7 @@ if (validateDataPartialCredit(vars =c({{selected.destinationvars | safe}}), data
                 el: new checkbox(config, {
                     label: partialCreditModel.t('chk1'),
                     no: "stderr",
-                    style: "ml-4",
+                    style: "ms-4",
                     bs_type: "valuebox",
                     extraction: "TextAsIs",
                     true_value: "TRUE",
@@ -89,7 +89,7 @@ if (validateDataPartialCredit(vars =c({{selected.destinationvars | safe}}), data
                 el: new checkbox(config, {
                     label: partialCreditModel.t('chk2'),
                     no: "normalize",
-                    style: "ml-4",
+                    style: "ms-4",
                     bs_type: "valuebox",
                     extraction: "TextAsIs",
                     true_value: "TRUE",

@@ -561,7 +561,7 @@ if (exists('BSkyDV'))rm(BSkyDV)
         el: new checkbox(config, {
           label: sem.t('highLowIndices'),
           no: "highLowIndices",
-          style: "ml-2",
+          style: "ms-2",
           newline: true,
           extraction: "Boolean",
         })
@@ -572,7 +572,7 @@ if (exists('BSkyDV'))rm(BSkyDV)
           label: sem.t('threshold'),
           min: 0,
           max: 99999999,
-          style: "ml-2",
+          style: "ms-2",
           step: 0.01,
           value: 3.84,
           extraction: "NoPrefix|UseComma"

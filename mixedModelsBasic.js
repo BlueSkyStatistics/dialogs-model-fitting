@@ -182,18 +182,18 @@ class mixedModelsBasic extends baseModal {
             RAD5: {
                 el: new radioButton(config, { label: mixedModelsBasic.t('rad5'), no: "GRP1", increment: "RAD5", value: "RAD5", state: "", extraction: "ValueAsIs" })
             },
-            label5: { el: new labelVar(config, { no: 'label5', label: mixedModelsBasic.t('label5'), style: "mt-1, ml-3", h: 8 }) },
+            label5: { el: new labelVar(config, { no: 'label5', label: mixedModelsBasic.t('label5'), style: "mt-1, ms-3", h: 8 }) },
             RAD6: {
-                el: new radioButton(config, { label: mixedModelsBasic.t('rad6'), no: "GRP4", increment: "RAD6", style: "ml-4 mt-0", value: "RAD6", state: "checked", extraction: "ValueAsIs" })
+                el: new radioButton(config, { label: mixedModelsBasic.t('rad6'), no: "GRP4", increment: "RAD6", style: "ms-4 mt-0", value: "RAD6", state: "checked", extraction: "ValueAsIs" })
             },
             RAD7: {
-                el: new radioButton(config, { label: mixedModelsBasic.t('rad7'), no: "GRP4", increment: "RAD7", style: "ml-4", value: "RAD7", state: "", extraction: "ValueAsIs" })
+                el: new radioButton(config, { label: mixedModelsBasic.t('rad7'), no: "GRP4", increment: "RAD7", style: "ms-4", value: "RAD7", state: "", extraction: "ValueAsIs" })
             },
             RAD13: {
-                el: new radioButton(config, { label: mixedModelsBasic.t('rad13'), no: "GRP4", increment: "RAD13", style: "ml-4", value: "RAD13", state: "", extraction: "ValueAsIs" })
+                el: new radioButton(config, { label: mixedModelsBasic.t('rad13'), no: "GRP4", increment: "RAD13", style: "ms-4", value: "RAD13", state: "", extraction: "ValueAsIs" })
             },
             RAD14: {
-                el: new radioButton(config, { label: mixedModelsBasic.t('rad14'), no: "GRP4", increment: "RAD14", style: "ml-4", value: "RAD14", state: "", extraction: "ValueAsIs" })
+                el: new radioButton(config, { label: mixedModelsBasic.t('rad14'), no: "GRP4", increment: "RAD14", style: "ms-4", value: "RAD14", state: "", extraction: "ValueAsIs" })
             },
             Rsquared: {
                 el: new checkbox(config, {
