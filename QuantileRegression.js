@@ -113,7 +113,7 @@ detach(package:SparseM)
 				el: new radioButton(config, {
 				label: QuantileRegression.t('brlabel'),
 				no: "estgrp",
-				style: "ml-3",
+				style: "ms-3",
 				increment: "br",
 				value: "br",
 				state: "checked",
@@ -124,7 +124,7 @@ detach(package:SparseM)
 				el: new radioButton(config, {
 				label: QuantileRegression.t('fnlabel'),
 				no: "estgrp",
-				style: "ml-3",
+				style: "ms-3",
 				increment: "fn",
 				value: "fn",
 				state: "",
@@ -135,7 +135,7 @@ detach(package:SparseM)
 				el: new radioButton(config, {
 				label: QuantileRegression.t('pfnlabel'),
 				no: "estgrp",
-				style: "ml-3",
+				style: "ms-3",
 				increment: "pfn",
 				value: "pfn",
 				state: "",
@@ -146,7 +146,7 @@ detach(package:SparseM)
 				el: new radioButton(config, {
 				label: QuantileRegression.t('sfnlabel'),
 				no: "estgrp",
-				style: "ml-3",
+				style: "ms-3",
 				increment: "sfn",
 				value: "sfn",
 				state: "",
@@ -164,7 +164,7 @@ detach(package:SparseM)
 				el: new radioButton(config, {
 				label: QuantileRegression.t('ranklabel'),
 				no: "stderrgrp",
-				style: "ml-3",
+				style: "ms-3",
 				increment: "rank",
 				value: "rank",
 				state: "checked",
@@ -175,7 +175,7 @@ detach(package:SparseM)
 				el: new radioButton(config, {
 				label: QuantileRegression.t('iidlabel'),
 				no: "stderrgrp",
-				style: "ml-3",
+				style: "ms-3",
 				increment: "iid",
 				value: "iid",
 				state: "",
@@ -186,7 +186,7 @@ detach(package:SparseM)
 				el: new radioButton(config, {
 				label: QuantileRegression.t('nidlabel'),
 				no: "stderrgrp",
-				style: "ml-3",
+				style: "ms-3",
 				increment: "nid",
 				value: "nid",
 				state: "",
@@ -197,7 +197,7 @@ detach(package:SparseM)
 				el: new radioButton(config, {
 				label: QuantileRegression.t('kernallabel'),
 				no: "stderrgrp",
-				style: "ml-3",
+				style: "ms-3",
 				increment: "kernal",
 				value: "ker",
 				state: "",
@@ -208,7 +208,7 @@ detach(package:SparseM)
 				el: new radioButton(config, {
 				label: QuantileRegression.t('bootstraplabel'),
 				no: "stderrgrp",
-				style: "ml-3",
+				style: "ms-3",
 				increment: "bootstrap",
 				value: "boot",
 				state: "",
@@ -219,7 +219,7 @@ detach(package:SparseM)
 				el: new inputSpinner(config, {
 				no: 'bootsamp',
 				label: QuantileRegression.t('bootsamplabel'),
-				style: "ml-5",
+				style: "ms-5",
 				min: 100,
 				max: 1000000,
 				step: 100,

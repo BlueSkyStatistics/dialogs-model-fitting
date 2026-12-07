@@ -92,7 +92,7 @@ BSkyLoadRefresh("{{selected.datasetToScore | safe}}")
             noneighbhors: {
                 el: new inputSpinner(config, {
                     no: 'noneighbhors',
-                    style: "ml-2",
+                    style: "ms-2",
                     label: KNNPredict.t('noneighbhors'),
                     min: 0,
                     max: 9999999,
@@ -118,7 +118,7 @@ BSkyLoadRefresh("{{selected.datasetToScore | safe}}")
                     no: 'predictedValues',
                     label: KNNPredict.t('predictedValues'),
                     placeholder: "",
-                    style: "ml-2",
+                    style: "ms-2",
                     required: true,
                     extraction: "TextAsIs",
                     value: ""

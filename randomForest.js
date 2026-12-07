@@ -148,7 +148,7 @@ if( !exists('{{selected.modelname | safe}}' ) || is.null({{selected.modelname | 
             newcolname: {
                 el: new input(config, {
                     no: 'newcolname',
-                    style: "ml-2",
+                    style: "ms-2",
                     label: randomForest.t('newcolname'),
                     placeholder: "",
                     type: "character",

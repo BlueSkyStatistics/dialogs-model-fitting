@@ -79,7 +79,7 @@ if (!validateDataRasch( vars =c({{selected.destinationvars | safe}}), data ="{{d
                 el: new checkbox(config, {
                     label: simpleRaschModel.t('chk1'),
                     no: "stderr",
-                    style: "ml-4",
+                    style: "ms-4",
                     bs_type: "valuebox",
                     extraction: "TextAsIs",
                     true_value: "TRUE",
@@ -92,7 +92,7 @@ if (!validateDataRasch( vars =c({{selected.destinationvars | safe}}), data ="{{d
                 el: new checkbox(config, {
                     label: simpleRaschModel.t('chk2'),
                     no: "normalize",
-                    style: "ml-4",
+                    style: "ms-4",
                     bs_type: "valuebox",
                     extraction: "TextAsIs",
                     true_value: "TRUE",
