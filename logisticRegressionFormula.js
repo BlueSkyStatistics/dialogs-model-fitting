@@ -12,7 +12,7 @@ var localization = {
         dependent: "Dependent variable",
         independent: "Independent variable(s)",
         generateplotchk: "Plot residuals vs fitted, normal Q-Q , scale-location and residuals vs leverage",
-        destination2: "Specify a variable with weights",
+        destination2: "Frequency weights (how many cases each row represents)",
         help: {
             title: "Logistic Regression",
             r_help: "help(glm, package ='stats')",
@@ -107,7 +107,7 @@ local(
         BSkyFormat(as.data.frame(BSky_anova),singleTableOutputHeader="Analysis of Deviance Table")
         BSkyFormat(attr(BSky_anova, "heading"))
         #McFadden R2
-        BSkyFormat( pR2({{selected.modelname | safe}}) ,singleTableOutputHeader="McFadden R2")
+        BSkyFormat( BSkyPseudoR2({{selected.modelname | safe}}) ,singleTableOutputHeader="McFadden R2")
         #odds ratio and 95% confidence interval
         BSkyFormat(exp(cbind(OR=coef({{selected.modelname | safe}}), stats::confint({{selected.modelname | safe}},level=0.95))),singleTableOutputHeader="Odds ratio(OR) and 95% Confidence interval ")
         {{if (options.selected.generateplotchk == "TRUE")}}#Displaying plots\nplot({{selected.modelname | safe}}){{/if}} 
